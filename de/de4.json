@@ -1,0 +1,694 @@
+[
+  {
+    "tieude": "Tiêu đề cấp 3",
+    "yeucau": "Tạo tiêu đề cấp 3 cho mục ôn tập.",
+    "de": "<h3>Góc ôn thi<\\h3>",
+    "dapan": [
+      "<h3>Góc ôn thi</h3>"
+    ],
+    "goiy": "Xem hướng của dấu gạch chéo.",
+    "giaithich": "Thẻ đóng dùng dấu / chứ không dùng \\."
+  },
+  {
+    "tieude": "Đoạn văn về căn tin",
+    "yeucau": "Viết một đoạn văn.",
+    "de": "<p>Căn tin mở cửa lúc 6 giờ 30.</p>\n<p>Em thường ăn sáng ở đó./p>",
+    "dapan": [
+      "<p>Căn tin mở cửa lúc 6 giờ 30.</p>\n<p>Em thường ăn sáng ở đó.</p>"
+    ],
+    "goiy": "Nhìn cuối dòng thứ hai.",
+    "giaithich": "Thẻ đóng thiếu dấu < : </p>."
+  },
+  {
+    "tieude": "In nghiêng cả câu",
+    "yeucau": "Cả câu được in nghiêng.",
+    "de": "<p><i>Học, học nữa, học mãi.</p>",
+    "dapan": [
+      "<p><i>Học, học nữa, học mãi.</i></p>"
+    ],
+    "goiy": "Có mấy thẻ mở, mấy thẻ đóng?",
+    "giaithich": "Cần đóng </i> trước </p>."
+  },
+  {
+    "tieude": "Ảnh thư viện",
+    "yeucau": "Hiển thị ảnh thuvien.jpg.",
+    "de": "<img sr=\"thuvien.jpg\" alt=\"Thư viện trường\">",
+    "dapan": [
+      "<img src=\"thuvien.jpg\" alt=\"Thư viện trường\">"
+    ],
+    "goiy": "Tên thuộc tính thiếu một chữ.",
+    "giaithich": "Thuộc tính đúng là src."
+  },
+  {
+    "tieude": "Thẻ mở danh sách",
+    "yeucau": "Danh sách dụng cụ thí nghiệm gồm hai mục.",
+    "de": "<ul\n  <li>Ống nghiệm</li>\n  <li>Đèn cồn</li>\n</ul>",
+    "dapan": [
+      "<ul>\n  <li>Ống nghiệm</li>\n  <li>Đèn cồn</li>\n</ul>"
+    ],
+    "goiy": "Xem dòng đầu tiên.",
+    "giaithich": "Thẻ mở thiếu dấu > : <ul>."
+  },
+  {
+    "tieude": "Đóng liên kết",
+    "yeucau": "Liên kết đến trang gopy.html.",
+    "de": "<a href=\"gopy.html\">Hộp thư góp ý</b>",
+    "dapan": [
+      "<a href=\"gopy.html\">Hộp thư góp ý</a>"
+    ],
+    "goiy": "Thẻ nào được mở?",
+    "giaithich": "Mở bằng <a> thì đóng bằng </a>."
+  },
+  {
+    "tieude": "Tên thẻ đoạn văn",
+    "yeucau": "Viết một đoạn văn thông báo.",
+    "de": "<pp>Ngày mai cả lớp mặc đồng phục.</p>",
+    "dapan": [
+      "<p>Ngày mai cả lớp mặc đồng phục.</p>"
+    ],
+    "goiy": "So sánh thẻ mở và thẻ đóng.",
+    "giaithich": "Thẻ đoạn văn là <p>."
+  },
+  {
+    "tieude": "Tiêu đề cấp 5",
+    "yeucau": "Tạo tiêu đề cấp 5.",
+    "de": "<h5>Ghi nhớ<h5/>",
+    "dapan": [
+      "<h5>Ghi nhớ</h5>"
+    ],
+    "goiy": "Dấu / đặt ở đâu?",
+    "giaithich": "Dấu / đứng ngay sau dấu < : </h5>."
+  },
+  {
+    "tieude": "Chữ thay thế",
+    "yeucau": "Ảnh có chữ thay thế là Sân bóng.",
+    "de": "<img src=\"sanbong.jpg\" alt=\"Sân bóng>",
+    "dapan": [
+      "<img src=\"sanbong.jpg\" alt=\"Sân bóng\">"
+    ],
+    "goiy": "Đếm dấu nháy của alt.",
+    "giaithich": "Giá trị của alt thiếu dấu nháy đóng."
+  },
+  {
+    "tieude": "Xuống dòng trong thơ",
+    "yeucau": "Ngắt dòng giữa hai câu trong một đoạn.",
+    "de": "<p>Sáng nay đến lớp<br Chiều về ôn bài</p>",
+    "dapan": [
+      "<p>Sáng nay đến lớp<br>Chiều về ôn bài</p>"
+    ],
+    "goiy": "Thẻ xuống dòng đã đủ ký tự chưa?",
+    "giaithich": "Thiếu dấu > : <br>."
+  },
+  {
+    "tieude": "Thiếu dấu ở thẻ mở",
+    "yeucau": "Chữ Lưu ý được in đậm.",
+    "de": "<p>b>Lưu ý</b>: tắt máy trước khi về.</p>",
+    "dapan": [
+      "<p><b>Lưu ý</b>: tắt máy trước khi về.</p>"
+    ],
+    "goiy": "Thẻ in đậm mở đầu bằng ký tự nào?",
+    "giaithich": "Thiếu dấu < : <b>."
+  },
+  {
+    "tieude": "Mục cuối danh sách",
+    "yeucau": "Danh sách món ăn gồm hai mục.",
+    "de": "<ol>\n  <li>Cơm tấm</li>\n  <li>Bún bò\n</ol>",
+    "dapan": [
+      "<ol>\n  <li>Cơm tấm</li>\n  <li>Bún bò</li>\n</ol>"
+    ],
+    "goiy": "So sánh hai mục.",
+    "giaithich": "Mục thứ hai thiếu </li>."
+  },
+  {
+    "tieude": "Đóng ghi chú sai",
+    "yeucau": "Viết một dòng ghi chú.",
+    "de": "<!-- Cập nhật ngày 30/12 --!>",
+    "dapan": [
+      "<!-- Cập nhật ngày 30/12 -->"
+    ],
+    "goiy": "Phần kết thúc có thừa ký tự.",
+    "giaithich": "Ghi chú kết thúc bằng --> ."
+  },
+  {
+    "tieude": "Chiều rộng ảnh",
+    "yeucau": "Ảnh rộng 250 pixel.",
+    "de": "<img src=\"lopnhac.jpg\" alt=\"Phòng nhạc\" widht=\"250\">",
+    "dapan": [
+      "<img src=\"lopnhac.jpg\" alt=\"Phòng nhạc\" width=\"250\">"
+    ],
+    "goiy": "Kiểm tra chính tả.",
+    "giaithich": "Thuộc tính đúng là width."
+  },
+  {
+    "tieude": "Đóng thẻ nhấn mạnh",
+    "yeucau": "Nhấn mạnh chữ Cấm bằng thẻ em.",
+    "de": "<p><em>Cấm</me> xả rác trong lớp.</p>",
+    "dapan": [
+      "<p><em>Cấm</em> xả rác trong lớp.</p>"
+    ],
+    "goiy": "Đọc kỹ tên thẻ đóng.",
+    "giaithich": "<em> đóng bằng </em>."
+  },
+  {
+    "tieude": "Dấu = trong ảnh",
+    "yeucau": "Ảnh cao 180 pixel.",
+    "de": "<img src=\"cotco.jpg\" alt=\"Cột cờ\" height\"180\">",
+    "dapan": [
+      "<img src=\"cotco.jpg\" alt=\"Cột cờ\" height=\"180\">"
+    ],
+    "goiy": "Thuộc tính và giá trị nối bằng gì?",
+    "giaithich": "Thiếu dấu = sau height."
+  },
+  {
+    "tieude": "Đóng thẻ meta",
+    "yeucau": "Khai báo bảng mã cho trang.",
+    "de": "<meta charset=\"utf-8\"></meta>",
+    "dapan": [
+      "<meta charset=\"utf-8\">"
+    ],
+    "goiy": "<meta> thuộc loại thẻ nào?",
+    "giaithich": "<meta> là thẻ đơn, không có </meta>."
+  },
+  {
+    "tieude": "Tên thẻ tiêu đề trang",
+    "yeucau": "Đặt tiêu đề trang là Đội tuyển Tin học.",
+    "de": "<titel>Đội tuyển Tin học</title>",
+    "dapan": [
+      "<title>Đội tuyển Tin học</title>"
+    ],
+    "goiy": "Đọc kỹ thẻ mở.",
+    "giaithich": "Tên thẻ đúng là title."
+  },
+  {
+    "tieude": "Gạch ngang chữ",
+    "yeucau": "Gạch ngang chữ 7 giờ, giữ nguyên phần còn lại.",
+    "de": "<p>Giờ tập trung: <del>7 giờ 6 giờ 45</p>",
+    "dapan": [
+      "<p>Giờ tập trung: <del>7 giờ</del> 6 giờ 45</p>"
+    ],
+    "goiy": "Thẻ gạch ngang nên kết thúc sau chữ nào?",
+    "giaithich": "Cần </del> ngay sau chữ 7 giờ."
+  },
+  {
+    "tieude": "Nháy mở của liên kết",
+    "yeucau": "Liên kết đến trang diendan.html.",
+    "de": "<a href=diendan.html\">Diễn đàn</a>",
+    "dapan": [
+      "<a href=\"diendan.html\">Diễn đàn</a>"
+    ],
+    "goiy": "Xem ngay sau dấu =.",
+    "giaithich": "Thiếu dấu nháy mở."
+  },
+  {
+    "tieude": "Đóng hàng tiêu đề",
+    "yeucau": "Một ô tiêu đề có chữ Sĩ số.",
+    "de": "<table border=\"1\">\n  <tr><th>Sĩ số</th></th>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <tr><th>Sĩ số</th></tr>\n</table>"
+    ],
+    "goiy": "Cuối hàng phải đóng thẻ gì?",
+    "giaithich": "Hàng mở bằng <tr> phải đóng bằng </tr>."
+  },
+  {
+    "tieude": "Tên thẻ đường kẻ",
+    "yeucau": "Kẻ đường ngang dưới tiêu đề.",
+    "de": "<h2>Nội quy phòng máy</h2>\n<rh>",
+    "dapan": [
+      "<h2>Nội quy phòng máy</h2>\n<hr>"
+    ],
+    "goiy": "Đọc kỹ dòng thứ hai.",
+    "giaithich": "Thẻ kẻ đường ngang là <hr>."
+  },
+  {
+    "tieude": "Mở thẻ ảnh",
+    "yeucau": "Chèn ảnh vuon.jpg.",
+    "de": "img src=\"vuon.jpg\" alt=\"Vườn trường\">",
+    "dapan": [
+      "<img src=\"vuon.jpg\" alt=\"Vườn trường\">"
+    ],
+    "goiy": "Ký tự đầu tiên của thẻ là gì?",
+    "giaithich": "Thiếu dấu < trước img."
+  },
+  {
+    "tieude": "Tiêu đề có chữ nghiêng",
+    "yeucau": "In nghiêng chữ xanh trong tiêu đề cấp 2.",
+    "de": "<h2>Mùa hè <i>xanh</h2></i>",
+    "dapan": [
+      "<h2>Mùa hè <i>xanh</i></h2>"
+    ],
+    "goiy": "Thẻ nào nằm bên trong?",
+    "giaithich": "Đóng </i> trước </h2>."
+  },
+  {
+    "tieude": "Đậm và nghiêng bằng strong, em",
+    "yeucau": "Chữ Khẩn vừa dùng strong vừa dùng em.",
+    "de": "<p><strong><em>Khẩn</strong></em></p>",
+    "dapan": [
+      "<p><strong><em>Khẩn</em></strong></p>",
+      "<p><em><strong>Khẩn</strong></em></p>"
+    ],
+    "goiy": "Thẻ mở sau thì đóng trước.",
+    "giaithich": "Hai thẻ phải lồng trọn trong nhau."
+  },
+  {
+    "tieude": "Đánh dấu chữ",
+    "yeucau": "Tô nổi bật chữ Hạn chót bằng thẻ đánh dấu.",
+    "de": "<p><makr>Hạn chót</mark> nộp bài là thứ Sáu.</p>",
+    "dapan": [
+      "<p><mark>Hạn chót</mark> nộp bài là thứ Sáu.</p>"
+    ],
+    "goiy": "So sánh thẻ mở và thẻ đóng.",
+    "giaithich": "Thẻ đánh dấu là <mark>."
+  },
+  {
+    "tieude": "Chữ nhỏ",
+    "yeucau": "Chỉ dòng Nguồn: Đoàn trường dùng chữ nhỏ.",
+    "de": "<p>Kế hoạch hội trại</p>\n<p><small>Nguồn: Đoàn trường</p>",
+    "dapan": [
+      "<p>Kế hoạch hội trại</p>\n<p><small>Nguồn: Đoàn trường</small></p>"
+    ],
+    "goiy": "Thẻ nào chưa đóng?",
+    "giaithich": "Cần đóng </small> trước </p>."
+  },
+  {
+    "tieude": "Công thức khí cacbonic",
+    "yeucau": "Số 2 trong CO2 viết thấp xuống.",
+    "de": "<p>Khí CO<sub>2</p></sub>",
+    "dapan": [
+      "<p>Khí CO<sub>2</sub></p>"
+    ],
+    "goiy": "Đóng thẻ trong trước.",
+    "giaithich": "Đóng </sub> rồi mới đóng </p>."
+  },
+  {
+    "tieude": "Danh sách đánh số",
+    "yeucau": "Danh sách đánh số gồm hai bước.",
+    "de": "<0l>\n  <li>Bật máy</li>\n  <li>Mở trình soạn thảo</li>\n</ol>",
+    "dapan": [
+      "<ol>\n  <li>Bật máy</li>\n  <li>Mở trình soạn thảo</li>\n</ol>"
+    ],
+    "goiy": "Phân biệt chữ o và số 0.",
+    "giaithich": "Thẻ đúng là <ol> với chữ o."
+  },
+  {
+    "tieude": "Đánh số La Mã",
+    "yeucau": "Đánh số danh sách bằng chữ số La Mã in hoa.",
+    "de": "<ol type=\"i\">\n  <li>Phần đọc hiểu</li>\n  <li>Phần viết</li>\n</ol>",
+    "dapan": [
+      "<ol type=\"I\">\n  <li>Phần đọc hiểu</li>\n  <li>Phần viết</li>\n</ol>"
+    ],
+    "goiy": "Phân biệt chữ i thường và chữ I hoa.",
+    "giaithich": "Dùng type=\"I\" (chữ i hoa)."
+  },
+  {
+    "tieude": "Kiểu dấu đầu dòng",
+    "yeucau": "Dấu đầu dòng là hình vuông.",
+    "de": "<ul type=\"squar\">\n  <li>Áo mưa</li>\n  <li>Đèn pin</li>\n</ul>",
+    "dapan": [
+      "<ul type=\"square\">\n  <li>Áo mưa</li>\n  <li>Đèn pin</li>\n</ul>"
+    ],
+    "goiy": "Đọc kỹ giá trị của type.",
+    "giaithich": "Giá trị đúng là square."
+  },
+  {
+    "tieude": "Danh sách định nghĩa",
+    "yeucau": "Thuật ngữ HTML kèm lời giải thích.",
+    "de": "<dl>\n  <dt>HTML</td>\n  <dd>Ngôn ngữ đánh dấu siêu văn bản</dd>\n</dl>",
+    "dapan": [
+      "<dl>\n  <dt>HTML</dt>\n  <dd>Ngôn ngữ đánh dấu siêu văn bản</dd>\n</dl>"
+    ],
+    "goiy": "Xem thẻ đóng của thuật ngữ.",
+    "giaithich": "<dt> phải đóng bằng </dt>."
+  },
+  {
+    "tieude": "Mục nằm ngoài danh sách",
+    "yeucau": "Cả hai mục đều thuộc danh sách.",
+    "de": "<ul>\n  <li>Vở ghi</li>\n</ul>\n  <li>Máy tính cầm tay</li>\n</ul>",
+    "dapan": [
+      "<ul>\n  <li>Vở ghi</li>\n  <li>Máy tính cầm tay</li>\n</ul>"
+    ],
+    "goiy": "Danh sách bị đóng quá sớm.",
+    "giaithich": "Bỏ thẻ </ul> thừa ở giữa."
+  },
+  {
+    "tieude": "Số bắt đầu của danh sách",
+    "yeucau": "Danh sách đánh số bắt đầu từ 3.",
+    "de": "<ol begin=\"3\">\n  <li>Lưu tệp</li>\n  <li>Xem thử</li>\n</ol>",
+    "dapan": [
+      "<ol start=\"3\">\n  <li>Lưu tệp</li>\n  <li>Xem thử</li>\n</ol>"
+    ],
+    "goiy": "Thuộc tính chỉ số bắt đầu tên là gì?",
+    "giaithich": "Thuộc tính đúng là start."
+  },
+  {
+    "tieude": "Ảnh ở thư mục cha",
+    "yeucau": "Ảnh bando.png nằm ở thư mục cha của thư mục chứa trang web.",
+    "de": "<img src=\"./bando.png\" alt=\"Bản đồ\">",
+    "dapan": [
+      "<img src=\"../bando.png\" alt=\"Bản đồ\">"
+    ],
+    "goiy": "Đi lên một cấp thư mục viết thế nào?",
+    "giaithich": "Dùng ../ để lên thư mục cha."
+  },
+  {
+    "tieude": "Giao thức liên kết",
+    "yeucau": "Liên kết đến https://example.com.",
+    "de": "<a href=\"htps://example.com\">Trang mẫu</a>",
+    "dapan": [
+      "<a href=\"https://example.com\">Trang mẫu</a>"
+    ],
+    "goiy": "Đọc kỹ phần đầu địa chỉ.",
+    "giaithich": "Giao thức đúng là https."
+  },
+  {
+    "tieude": "Liên kết gọi điện",
+    "yeucau": "Bấm vào thì gọi số 0123456789.",
+    "de": "<a href=\"phone:0123456789\">Gọi văn phòng Đoàn</a>",
+    "dapan": [
+      "<a href=\"tel:0123456789\">Gọi văn phòng Đoàn</a>"
+    ],
+    "goiy": "Tiền tố gọi điện gồm ba chữ cái.",
+    "giaithich": "Liên kết gọi điện dùng tel: ."
+  },
+  {
+    "tieude": "Địa chỉ thư",
+    "yeucau": "Gửi thư đến clbtin@example.com.",
+    "de": "<a href=\"mailto:clbtin.example.com\">Thư cho câu lạc bộ</a>",
+    "dapan": [
+      "<a href=\"mailto:clbtin@example.com\">Thư cho câu lạc bộ</a>"
+    ],
+    "goiy": "Địa chỉ thư điện tử cần ký hiệu gì?",
+    "giaithich": "Phải có dấu @ giữa tên và miền."
+  },
+  {
+    "tieude": "Chú thích khi rê chuột",
+    "yeucau": "Rê chuột vào liên kết thì hiện chữ Xem thời gian biểu.",
+    "de": "<a href=\"lich.html\" titel=\"Xem thời gian biểu\">Lịch</a>",
+    "dapan": [
+      "<a href=\"lich.html\" title=\"Xem thời gian biểu\">Lịch</a>"
+    ],
+    "goiy": "Kiểm tra tên thuộc tính thứ hai.",
+    "giaithich": "Thuộc tính chú thích là title."
+  },
+  {
+    "tieude": "Mở tab mới",
+    "yeucau": "Liên kết mở trang noiquy.html trong thẻ mới.",
+    "de": "<a href=\"noiquy.html\" traget=\"_blank\">Nội quy</a>",
+    "dapan": [
+      "<a href=\"noiquy.html\" target=\"_blank\">Nội quy</a>"
+    ],
+    "goiy": "Đọc kỹ thuộc tính thứ hai.",
+    "giaithich": "Thuộc tính đúng là target."
+  },
+  {
+    "tieude": "Liên kết in đậm",
+    "yeucau": "Liên kết Đăng ký được in đậm.",
+    "de": "<p><b><a href=\"dangky.html\">Đăng ký</b></a></p>",
+    "dapan": [
+      "<p><b><a href=\"dangky.html\">Đăng ký</a></b></p>",
+      "<p><a href=\"dangky.html\"><b>Đăng ký</b></a></p>"
+    ],
+    "goiy": "Thẻ mở sau thì đóng trước.",
+    "giaithich": "Hai thẻ phải lồng trọn trong nhau."
+  },
+  {
+    "tieude": "Mục lục đến Liên hệ",
+    "yeucau": "Bấm vào mục lục thì chuyển đến phần có id là lienhe.",
+    "de": "<a href=\"lienhe#\">Liên hệ</a>\n<h3 id=\"lienhe\">Liên hệ</h3>",
+    "dapan": [
+      "<a href=\"#lienhe\">Liên hệ</a>\n<h3 id=\"lienhe\">Liên hệ</h3>"
+    ],
+    "goiy": "Dấu # đặt trước hay sau?",
+    "giaithich": "Viết href=\"#lienhe\"."
+  },
+  {
+    "tieude": "Trùng khớp chữ hoa",
+    "yeucau": "Giữ nguyên id, sửa liên kết đến phần Chương 1.",
+    "de": "<a href=\"#Chuong1\">Chương 1</a>\n<h2 id=\"chuong1\">Chương 1</h2>",
+    "dapan": [
+      "<a href=\"#chuong1\">Chương 1</a>\n<h2 id=\"chuong1\">Chương 1</h2>"
+    ],
+    "goiy": "id phân biệt chữ hoa và chữ thường.",
+    "giaithich": "href phải giống hệt id: #chuong1."
+  },
+  {
+    "tieude": "Mục lục hai phần",
+    "yeucau": "Mỗi mục trong mục lục dẫn đến đúng phần cùng tên.",
+    "de": "<a href=\"#toan\">Toán</a>\n<a href=\"#toan\">Văn</a>\n<h2 id=\"toan\">Toán</h2>\n<h2 id=\"van\">Văn</h2>",
+    "dapan": [
+      "<a href=\"#toan\">Toán</a>\n<a href=\"#van\">Văn</a>\n<h2 id=\"toan\">Toán</h2>\n<h2 id=\"van\">Văn</h2>"
+    ],
+    "goiy": "Xem liên kết thứ hai dẫn đi đâu.",
+    "giaithich": "Liên kết Văn phải trỏ đến #van."
+  },
+  {
+    "tieude": "Đóng hàng cuối",
+    "yeucau": "Bảng có hai hàng: Tổ 3 và Tổ 4.",
+    "de": "<table border=\"1\">\n  <tr><td>Tổ 3</td></tr>\n  <tr><td>Tổ 4</td>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <tr><td>Tổ 3</td></tr>\n  <tr><td>Tổ 4</td></tr>\n</table>"
+    ],
+    "goiy": "So sánh hai hàng.",
+    "giaithich": "Hàng thứ hai thiếu </tr>."
+  },
+  {
+    "tieude": "Tên thẻ ô",
+    "yeucau": "Một hàng gồm hai ô.",
+    "de": "<table border=\"1\">\n  <tr><dt>Vật lí</td><td>Phòng 5</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <tr><td>Vật lí</td><td>Phòng 5</td></tr>\n</table>"
+    ],
+    "goiy": "Đọc kỹ thẻ mở của ô đầu.",
+    "giaithich": "Ô dữ liệu là <td>, không phải <dt>."
+  },
+  {
+    "tieude": "Đóng caption",
+    "yeucau": "Bảng có tên là Lịch trực nhật.",
+    "de": "<table border=\"1\">\n  <caption>Lịch trực nhật\n  <tr><td>Tổ 1</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <caption>Lịch trực nhật</caption>\n  <tr><td>Tổ 1</td></tr>\n</table>"
+    ],
+    "goiy": "Tên bảng kết thúc ở đâu?",
+    "giaithich": "Cần </caption> sau tên bảng."
+  },
+  {
+    "tieude": "Nháy trong bảng",
+    "yeucau": "Bảng có đường viền dày 2 pixel.",
+    "de": "<table border=\"2>\n  <tr><td>Sinh học</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"2\">\n  <tr><td>Sinh học</td></tr>\n</table>"
+    ],
+    "goiy": "Xem dòng đầu tiên.",
+    "giaithich": "Giá trị của border thiếu dấu nháy đóng."
+  },
+  {
+    "tieude": "Thiếu thẻ mở ô",
+    "yeucau": "Một hàng gồm hai ô: Tiết 3 và Địa lí.",
+    "de": "<table border=\"1\">\n  <tr><td>Tiết 3</td>Địa lí</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <tr><td>Tiết 3</td><td>Địa lí</td></tr>\n</table>"
+    ],
+    "goiy": "Ô thứ hai bắt đầu từ đâu?",
+    "giaithich": "Cần <td> trước chữ Địa lí."
+  },
+  {
+    "tieude": "Nháy của id",
+    "yeucau": "Bấm vào liên kết thì đến phần Khen thưởng.",
+    "de": "<a href=\"#khenthuong\">Khen thưởng</a>\n<h2 id=\"khenthuong>Khen thưởng</h2>",
+    "dapan": [
+      "<a href=\"#khenthuong\">Khen thưởng</a>\n<h2 id=\"khenthuong\">Khen thưởng</h2>"
+    ],
+    "goiy": "Đếm dấu nháy ở dòng thứ hai.",
+    "giaithich": "Giá trị của id thiếu dấu nháy đóng."
+  },
+  {
+    "tieude": "Đóng phần đầu",
+    "yeucau": "Phần đầu trang phải kết thúc đúng.",
+    "de": "<head>\n  <title>Tủ sách lớp</title>\n<head>\n<body>\n</body>",
+    "dapan": [
+      "<head>\n  <title>Tủ sách lớp</title>\n</head>\n<body>\n</body>"
+    ],
+    "goiy": "Xem dòng thứ ba.",
+    "giaithich": "Phải đóng bằng </head>."
+  },
+  {
+    "tieude": "Mở ghi chú thiếu dấu !",
+    "yeucau": "Ghi chú không được hiển thị trên trang.",
+    "de": "<-- Phần chân trang -->",
+    "dapan": [
+      "<!-- Phần chân trang -->"
+    ],
+    "goiy": "So với cú pháp ghi chú, còn thiếu ký tự nào?",
+    "giaithich": "Ghi chú mở bằng <!-- ."
+  },
+  {
+    "tieude": "Ba thẻ lồng nhau",
+    "yeucau": "Chữ Nhất vừa đậm vừa nghiêng, nằm trong một đoạn văn.",
+    "de": "<p>Giải <b><i>Nhất</i></p></b>",
+    "dapan": [
+      "<p>Giải <b><i>Nhất</i></b></p>"
+    ],
+    "goiy": "Đoạn văn là thẻ ngoài cùng.",
+    "giaithich": "Đóng </b> trước </p>."
+  },
+  {
+    "tieude": "Đóng danh sách lồng",
+    "yeucau": "Mục Tổ 1 chứa danh sách con gồm một bạn.",
+    "de": "<ul>\n  <li>Tổ 1\n    <ul>\n      <li>Bạn An</li>\n  </li>\n    </ul>\n</ul>",
+    "dapan": [
+      "<ul>\n  <li>Tổ 1\n    <ul>\n      <li>Bạn An</li>\n    </ul>\n  </li>\n</ul>"
+    ],
+    "goiy": "Danh sách con nằm trong mục nào?",
+    "giaithich": "Đóng </ul> của danh sách con trước </li>."
+  },
+  {
+    "tieude": "Mục cha chưa đóng",
+    "yeucau": "Danh sách ngoài có hai mục: Tự nhiên và Xã hội.",
+    "de": "<ul>\n  <li>Tự nhiên\n    <ol><li>Hóa học</li></ol>\n  <li>Xã hội</li>\n</ul>",
+    "dapan": [
+      "<ul>\n  <li>Tự nhiên\n    <ol><li>Hóa học</li></ol>\n  </li>\n  <li>Xã hội</li>\n</ul>"
+    ],
+    "goiy": "Mục Tự nhiên kết thúc ở đâu?",
+    "giaithich": "Cần </li> sau danh sách con."
+  },
+  {
+    "tieude": "Ô và bảng",
+    "yeucau": "Đóng ô, hàng rồi đến bảng.",
+    "de": "<table border=\"1\">\n  <tr><td>Công nghệ</td>\n</table>\n</tr>",
+    "dapan": [
+      "<table border=\"1\">\n  <tr><td>Công nghệ</td>\n</tr>\n</table>"
+    ],
+    "goiy": "Thẻ nào bao ngoài cùng?",
+    "giaithich": "</tr> phải đứng trước </table>."
+  },
+  {
+    "tieude": "Gộp cột hay gộp hàng",
+    "yeucau": "Ô Kết quả học kì rộng bằng hai cột.",
+    "de": "<table border=\"1\">\n  <tr><th rowspan=\"2\">Kết quả học kì</th></tr>\n  <tr><td>Môn</td><td>Điểm</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <tr><th colspan=\"2\">Kết quả học kì</th></tr>\n  <tr><td>Môn</td><td>Điểm</td></tr>\n</table>"
+    ],
+    "goiy": "Rộng theo cột thì dùng thuộc tính nào?",
+    "giaithich": "Gộp cột dùng colspan."
+  },
+  {
+    "tieude": "Số hàng cần gộp",
+    "yeucau": "Ô Thứ Ba cao đúng bằng ba hàng của bảng.",
+    "de": "<table border=\"1\">\n  <tr><td rowspan=\"2\">Thứ Ba</td><td>Toán</td></tr>\n  <tr><td>Anh</td></tr>\n  <tr><td>Sử</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <tr><td rowspan=\"3\">Thứ Ba</td><td>Toán</td></tr>\n  <tr><td>Anh</td></tr>\n  <tr><td>Sử</td></tr>\n</table>"
+    ],
+    "goiy": "Đếm số hàng của bảng.",
+    "giaithich": "Ô cao ba hàng nên rowspan=\"3\"."
+  },
+  {
+    "tieude": "Đóng phần đầu bảng",
+    "yeucau": "Hàng tiêu đề nằm trong thead.",
+    "de": "<table>\n  <thead>\n    <tr><th>Lớp</th></tr>\n  </tbody>\n</table>",
+    "dapan": [
+      "<table>\n  <thead>\n    <tr><th>Lớp</th></tr>\n  </thead>\n</table>"
+    ],
+    "goiy": "So sánh thẻ mở và đóng của phần đầu bảng.",
+    "giaithich": "<thead> phải đóng bằng </thead>."
+  },
+  {
+    "tieude": "Tên bảng sai chỗ",
+    "yeucau": "Thẻ caption phải nằm trong bảng, trước hàng đầu tiên.",
+    "de": "<caption>Điểm rèn luyện</caption>\n<table border=\"1\">\n  <tr><td>Tốt</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n  <caption>Điểm rèn luyện</caption>\n  <tr><td>Tốt</td></tr>\n</table>"
+    ],
+    "goiy": "caption thuộc về thẻ nào?",
+    "giaithich": "Đặt <caption> ngay sau thẻ mở <table>."
+  },
+  {
+    "tieude": "Phần thân sai chỗ",
+    "yeucau": "Tiêu đề Chào tân học sinh phải nằm trong phần thân.",
+    "de": "<html>\n<head></head>\n<h1>Chào tân học sinh</h1>\n<body>\n</body>\n</html>",
+    "dapan": [
+      "<html>\n<head></head>\n<body>\n<h1>Chào tân học sinh</h1>\n</body>\n</html>"
+    ],
+    "goiy": "Nội dung hiển thị đặt ở đâu?",
+    "giaithich": "<h1> phải nằm giữa <body> và </body>."
+  },
+  {
+    "tieude": "meta sai chỗ",
+    "yeucau": "Khai báo bảng mã phải nằm trong phần đầu trang.",
+    "de": "<head>\n  <title>Bản tin 12A5</title>\n</head>\n<meta charset=\"utf-8\">\n<body>\n</body>",
+    "dapan": [
+      "<head>\n  <title>Bản tin 12A5</title>\n  <meta charset=\"utf-8\">\n</head>\n<body>\n</body>"
+    ],
+    "goiy": "<meta> đang đứng ngoài phần nào?",
+    "giaithich": "Đặt <meta> giữa <head> và </head>."
+  },
+  {
+    "tieude": "Thiếu thẻ mở phần thân",
+    "yeucau": "Trang có đủ phần đầu và phần thân.",
+    "de": "<html>\n<head>\n  <title>Ảnh kỷ yếu</title>\n</head>\n  <p>Lưu giữ kỷ niệm.</p>\n</body>\n</html>",
+    "dapan": [
+      "<html>\n<head>\n  <title>Ảnh kỷ yếu</title>\n</head>\n<body>\n  <p>Lưu giữ kỷ niệm.</p>\n</body>\n</html>"
+    ],
+    "goiy": "Có </body> nhưng thiếu gì?",
+    "giaithich": "Cần <body> sau </head>."
+  },
+  {
+    "tieude": "Thiếu thẻ đóng cả trang",
+    "yeucau": "Trang HTML phải được đóng đầy đủ.",
+    "de": "<html>\n<head></head>\n<body>\n  <p>Hẹn gặp lại.</p>\n</body>",
+    "dapan": [
+      "<html>\n<head></head>\n<body>\n  <p>Hẹn gặp lại.</p>\n</body>\n</html>"
+    ],
+    "goiy": "Thẻ mở đầu tiên đã đóng chưa?",
+    "giaithich": "Cần </html> ở cuối."
+  },
+  {
+    "tieude": "Vị trí trong thư mục con",
+    "yeucau": "Liên kết đến phần có id là de1 trong tệp toan.html thuộc thư mục onthi.",
+    "de": "<a href=\"onthi/toan.html/#de1\">Đề Toán số 1</a>",
+    "dapan": [
+      "<a href=\"onthi/toan.html#de1\">Đề Toán số 1</a>"
+    ],
+    "goiy": "Sau tên tệp có nên có dấu gạch chéo?",
+    "giaithich": "Viết toan.html#de1."
+  },
+  {
+    "tieude": "Trùng phần mở rộng",
+    "yeucau": "Hiển thị tệp ảnh huyhieu.gif.",
+    "de": "<img src=\"huyhieu..gif\" alt=\"Huy hiệu Đoàn\">",
+    "dapan": [
+      "<img src=\"huyhieu.gif\" alt=\"Huy hiệu Đoàn\">"
+    ],
+    "goiy": "Đếm số dấu chấm.",
+    "giaithich": "Chỉ có một dấu chấm trước phần mở rộng."
+  },
+  {
+    "tieude": "Nháy giữa hai thuộc tính",
+    "yeucau": "Ảnh qr.png rộng 100 pixel.",
+    "de": "<img src=\"qr.png\" alt=\"Mã QR width=\"100\">",
+    "dapan": [
+      "<img src=\"qr.png\" alt=\"Mã QR\" width=\"100\">"
+    ],
+    "goiy": "Giá trị của alt kết thúc ở đâu?",
+    "giaithich": "Cần dấu nháy đóng sau chữ Mã QR."
+  },
+  {
+    "tieude": "Ghi chú chồng lên thẻ",
+    "yeucau": "Ẩn cả đoạn văn Bản nháp bằng ghi chú.",
+    "de": "<p><!-- Bản nháp</p> -->",
+    "dapan": [
+      "<!-- <p>Bản nháp</p> -->"
+    ],
+    "goiy": "Thẻ mở đoạn đang nằm ngoài ghi chú.",
+    "giaithich": "Ghi chú phải bao trọn cả <p> và </p>."
+  },
+  {
+    "tieude": "Trùng id",
+    "yeucau": "Liên kết Hoạt động dẫn đến tiêu đề Hoạt động.",
+    "de": "<a href=\"#hoatdong\">Hoạt động</a>\n<h2 id=\"thanhtich\">Hoạt động</h2>\n<h2 id=\"thanhtich\">Thành tích</h2>",
+    "dapan": [
+      "<a href=\"#hoatdong\">Hoạt động</a>\n<h2 id=\"hoatdong\">Hoạt động</h2>\n<h2 id=\"thanhtich\">Thành tích</h2>"
+    ],
+    "goiy": "Hai tiêu đề đang dùng chung một thứ.",
+    "giaithich": "Mỗi id là duy nhất; tiêu đề đầu phải có id=\"hoatdong\"."
+  }
+]
