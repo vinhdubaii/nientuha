@@ -1,0 +1,23 @@
+CÁCH THÊM ĐỀ
+
+1. Tạo file mới trong thư mục de/, đặt tên theo số tiếp theo: de3.json, de4.json, ...
+   Không bỏ cách số (thiếu de3.json thì de4.json không được nạp).
+2. Mỗi file là một danh sách câu hỏi:
+
+[
+  {
+    "tieude": "Liên kết",
+    "yeucau": "Tạo liên kết đến Google.",
+    "de": "<a href=\"https://www.google.com>Google</a>",
+    "dapan": ["<a href=\"https://www.google.com\">Google</a>"],
+    "goiy": "Đếm số dấu nháy kép.",
+    "giaithich": "Thiếu dấu nháy đóng."
+  }
+]
+
+- Bắt buộc: yeucau, de, dapan. Ba mục còn lại có thể bỏ.
+- Dấu nháy kép trong mã viết là \"  ; xuống dòng viết là \n
+- Các câu cách nhau bằng dấu phẩy, câu cuối không có dấu phẩy.
+- dapan có thể liệt kê nhiều cách sửa đúng.
+3. Tải lại CẢ thư mục (hoặc file zip) lên Cloudflare Pages.
+   Nếu có file hoặc câu bị lỗi, trang web sẽ báo tên file và số câu.

@@ -1,0 +1,203 @@
+[
+  {
+    "tieude": "Tiêu đề trang",
+    "yeucau": "Đặt tiêu đề hiển thị trên thẻ trình duyệt.",
+    "de": "<title>Trang cá nhân<title>",
+    "dapan": [
+      "<title>Trang cá nhân</title>"
+    ],
+    "goiy": "Thẻ đóng khác thẻ mở ở ký tự nào?",
+    "giaithich": "Thẻ đóng phải có dấu / : </title>."
+  },
+  {
+    "tieude": "Tiêu đề lớn nhất",
+    "yeucau": "Tạo tiêu đề cấp lớn nhất trên trang.",
+    "de": "<h1>Chào mừng bạn đến với trang của mình</h2>",
+    "dapan": [
+      "<h1>Chào mừng bạn đến với trang của mình</h1>"
+    ],
+    "goiy": "So sánh thẻ mở và thẻ đóng.",
+    "giaithich": "Thẻ mở <h1> phải đi với thẻ đóng </h1>."
+  },
+  {
+    "tieude": "Lồng thẻ định dạng",
+    "yeucau": "Chữ vừa in đậm vừa in nghiêng.",
+    "de": "<p><b><i>Em yêu môn Tin học</b></i></p>",
+    "dapan": [
+      "<p><b><i>Em yêu môn Tin học</i></b></p>",
+      "<p><i><b>Em yêu môn Tin học</b></i></p>"
+    ],
+    "goiy": "Thẻ mở sau thì phải đóng trước.",
+    "giaithich": "Các thẻ lồng nhau phải đóng theo thứ tự ngược với thứ tự mở."
+  },
+  {
+    "tieude": "Liên kết",
+    "yeucau": "Tạo liên kết đến Google.",
+    "de": "<a href=\"https://www.google.com>Google</a>",
+    "dapan": [
+      "<a href=\"https://www.google.com\">Google</a>"
+    ],
+    "goiy": "Đếm số dấu nháy kép.",
+    "giaithich": "Giá trị thuộc tính phải có đủ dấu nháy mở và nháy đóng."
+  },
+  {
+    "tieude": "Chèn hình ảnh",
+    "yeucau": "Hiển thị ảnh hoa.jpg.",
+    "de": "<img scr=\"hoa.jpg\" alt=\"Hoa hướng dương\">",
+    "dapan": [
+      "<img src=\"hoa.jpg\" alt=\"Hoa hướng dương\">"
+    ],
+    "goiy": "Kiểm tra chính tả tên thuộc tính.",
+    "giaithich": "Thuộc tính chỉ đường dẫn ảnh là src, không phải scr."
+  },
+  {
+    "tieude": "Đoạn văn",
+    "yeucau": "Viết một đoạn văn hoàn chỉnh.",
+    "de": "<p>Lớp 12A1 là lớp của em.",
+    "dapan": [
+      "<p>Lớp 12A1 là lớp của em.</p>"
+    ],
+    "goiy": "Đoạn văn đã kết thúc chưa?",
+    "giaithich": "Cần thẻ đóng </p> ở cuối đoạn."
+  },
+  {
+    "tieude": "Danh sách không thứ tự",
+    "yeucau": "Danh sách sở thích gồm hai mục.",
+    "de": "<ul>\n  <li>Đọc sách</li>\n  <li>Bơi lội<li>\n</ul>",
+    "dapan": [
+      "<ul>\n<li>Đọc sách</li>\n<li>Bơi lội</li>\n</ul>"
+    ],
+    "goiy": "Xem kỹ mục thứ hai.",
+    "giaithich": "Mục thứ hai phải đóng bằng </li>."
+  },
+  {
+    "tieude": "Danh sách có thứ tự",
+    "yeucau": "Danh sách đánh số 1, 2.",
+    "de": "<ol>\n  <li>Mở máy tính</li>\n  <li>Đăng nhập</li>\n</ul>",
+    "dapan": [
+      "<ol>\n<li>Mở máy tính</li>\n<li>Đăng nhập</li>\n</ol>"
+    ],
+    "goiy": "Danh sách đánh số dùng thẻ nào?",
+    "giaithich": "Mở bằng <ol> thì phải đóng bằng </ol>."
+  },
+  {
+    "tieude": "Địa chỉ liên kết",
+    "yeucau": "Liên kết đến trang của Bộ Giáo dục và Đào tạo.",
+    "de": "<a link=\"https://moet.gov.vn\">Bộ Giáo dục và Đào tạo</a>",
+    "dapan": [
+      "<a href=\"https://moet.gov.vn\">Bộ Giáo dục và Đào tạo</a>"
+    ],
+    "goiy": "Thuộc tính nào chứa địa chỉ đích?",
+    "giaithich": "Thẻ <a> dùng thuộc tính href để chỉ địa chỉ đích."
+  },
+  {
+    "tieude": "Xuống dòng",
+    "yeucau": "Hiển thị hai dòng trong cùng một đoạn.",
+    "de": "<p>Dòng thứ nhất</br>Dòng thứ hai</p>",
+    "dapan": [
+      "<p>Dòng thứ nhất<br>Dòng thứ hai</p>"
+    ],
+    "goiy": "Thẻ xuống dòng là thẻ đơn.",
+    "giaithich": "Viết <br>. Không có thẻ </br>."
+  },
+  {
+    "tieude": "Tiêu đề mục",
+    "yeucau": "Tạo tiêu đề cấp 2.",
+    "de": "<h2 Sở thích của em</h2>",
+    "dapan": [
+      "<h2>Sở thích của em</h2>"
+    ],
+    "goiy": "Thẻ mở đã đầy đủ chưa?",
+    "giaithich": "Thẻ mở thiếu dấu > : <h2>."
+  },
+  {
+    "tieude": "Kích thước ảnh",
+    "yeucau": "Ảnh rộng 200 pixel.",
+    "de": "<img src=\"meo.jpg\" alt=\"Con mèo\" width=200\">",
+    "dapan": [
+      "<img src=\"meo.jpg\" alt=\"Con mèo\" width=\"200\">"
+    ],
+    "goiy": "Xem giá trị của width.",
+    "giaithich": "Giá trị 200 thiếu dấu nháy mở."
+  },
+  {
+    "tieude": "Hàng trong bảng",
+    "yeucau": "Một hàng gồm hai ô.",
+    "de": "<table border=\"1\">\n  <tr><td>Toán</td><td>Tin học</tr></td>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n<tr><td>Toán</td><td>Tin học</td></tr>\n</table>"
+    ],
+    "goiy": "Ô nằm trong hàng, vậy thẻ nào đóng trước?",
+    "giaithich": "Đóng ô </td> trước rồi mới đóng hàng </tr>."
+  },
+  {
+    "tieude": "Ô tiêu đề bảng",
+    "yeucau": "Hàng tiêu đề gồm hai ô tiêu đề.",
+    "de": "<table border=\"1\">\n  <tr><th>Thứ</th><th>Môn học</td></tr>\n</table>",
+    "dapan": [
+      "<table border=\"1\">\n<tr><th>Thứ</th><th>Môn học</th></tr>\n</table>"
+    ],
+    "goiy": "So sánh thẻ mở và đóng của ô thứ hai.",
+    "giaithich": "Ô tiêu đề mở bằng <th> phải đóng bằng </th>."
+  },
+  {
+    "tieude": "Mục lục: liên kết trong trang",
+    "yeucau": "Bấm vào mục lục thì chuyển đến phần Giới thiệu.",
+    "de": "<a href=\"gioithieu\">Giới thiệu</a>\n<h2 id=\"gioithieu\">Giới thiệu</h2>",
+    "dapan": [
+      "<a href=\"#gioithieu\">Giới thiệu</a>\n<h2 id=\"gioithieu\">Giới thiệu</h2>"
+    ],
+    "goiy": "Liên kết đến vị trí trong cùng trang cần một ký hiệu.",
+    "giaithich": "Dùng href=\"#gioithieu\" để trỏ đến phần tử có id=\"gioithieu\"."
+  },
+  {
+    "tieude": "Mục lục: đặt tên vị trí",
+    "yeucau": "Bấm vào mục lục thì chuyển đến phần Sở thích.",
+    "de": "<a href=\"#sothich\">Sở thích</a>\n<h2 id=\"#sothich\">Sở thích</h2>",
+    "dapan": [
+      "<a href=\"#sothich\">Sở thích</a>\n<h2 id=\"sothich\">Sở thích</h2>"
+    ],
+    "goiy": "Dấu # chỉ viết ở một trong hai chỗ.",
+    "giaithich": "id không có dấu #, chỉ href mới có."
+  },
+  {
+    "tieude": "Mở trong thẻ mới",
+    "yeucau": "Liên kết mở trang Google trong thẻ mới.",
+    "de": "<a href=\"https://www.google.com\" target=\"blank\">Tìm kiếm</a>",
+    "dapan": [
+      "<a href=\"https://www.google.com\" target=\"_blank\">Tìm kiếm</a>"
+    ],
+    "goiy": "Giá trị của target thiếu một ký tự.",
+    "giaithich": "Giá trị đúng là target=\"_blank\" (có dấu gạch dưới)."
+  },
+  {
+    "tieude": "Cấu trúc trang",
+    "yeucau": "Phần head phải kết thúc trước khi phần body bắt đầu.",
+    "de": "<html>\n<head>\n  <title>Web của em</title>\n<body>\n</head>\n  <p>Xin chào</p>\n</body>\n</html>",
+    "dapan": [
+      "<html>\n<head>\n<title>Web của em</title>\n</head>\n<body>\n<p>Xin chào</p>\n</body>\n</html>"
+    ],
+    "goiy": "Vị trí của </head> và <body>.",
+    "giaithich": "</head> phải đứng trước <body>."
+  },
+  {
+    "tieude": "Ghi chú",
+    "yeucau": "Viết một dòng ghi chú không hiển thị trên trang.",
+    "de": "<!- Đây là phần liên hệ -->",
+    "dapan": [
+      "<!-- Đây là phần liên hệ -->"
+    ],
+    "goiy": "Đếm số dấu gạch ngang ở đầu.",
+    "giaithich": "Ghi chú bắt đầu bằng <!-- và kết thúc bằng -->."
+  },
+  {
+    "tieude": "Thuộc tính ảnh",
+    "yeucau": "Hiển thị ảnh trường học.",
+    "de": "<img src\"truong.jpg\" alt=\"Trường em\">",
+    "dapan": [
+      "<img src=\"truong.jpg\" alt=\"Trường em\">"
+    ],
+    "goiy": "Giữa tên thuộc tính và giá trị cần gì?",
+    "giaithich": "Phải viết src=\"truong.jpg\", thiếu dấu =."
+  }
+]
