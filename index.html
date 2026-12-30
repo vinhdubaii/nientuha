@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Luyện sửa lỗi HTML - Tin học 12</title>
+<style>
+  :root{--bg:#f4f6fb;--card:#fff;--ink:#1c2333;--mute:#5d6780;--line:#dde2ee;--pri:#2f55d4;--ok:#177245;--okbg:#e5f5ec;--bad:#b3261e;--badbg:#fdeceb;--code:#111827;--codeink:#e5e9f5}
+  @media (prefers-color-scheme:dark){:root{--bg:#10131b;--card:#1a1f2b;--ink:#e8ebf4;--mute:#9aa3ba;--line:#2c3346;--pri:#7c9bff;--ok:#6fd39b;--okbg:#15301f;--bad:#ff9a92;--badbg:#391b1a;--code:#0a0d14}}
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
+  main{max-width:760px;margin:0 auto;padding:20px 16px 48px}
+  h1{font-size:1.6rem;margin:8px 0 2px}
+  .sub{color:var(--mute);margin:0 0 16px}
+  button{font:inherit;cursor:pointer;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:8px;padding:8px 14px}
+  button:hover{border-color:var(--pri)}
+  button.pri,button.on{background:var(--pri);border-color:var(--pri);color:#fff}
+  @media (prefers-color-scheme:dark){button.pri,button.on{color:#10131b}}
+  button:disabled{opacity:.45;cursor:default}
+  .row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+  .nums{display:grid;grid-template-columns:repeat(10,1fr);gap:6px;margin:14px 0}
+  .nums button{padding:6px 0}
+  .nums button.done{background:var(--okbg);border-color:var(--ok);color:var(--ok)}
+  .nums button.cur{outline:3px solid var(--pri);outline-offset:1px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px;margin-top:14px}
+  .card h2{font-size:1.05rem;margin:0 0 4px}
+  .req{margin:0 0 10px;color:var(--mute)}
+  textarea{width:100%;font-family:ui-monospace,Consolas,Menlo,monospace;font-size:15px;line-height:1.5;background:var(--code);color:var(--codeink);border:1px solid var(--line);border-radius:8px;padding:12px;resize:vertical;margin-bottom:10px;white-space:pre;overflow:auto}
+  .msg{margin-top:10px;padding:10px 12px;border-radius:8px}
+  .msg.ok{background:var(--okbg);color:var(--ok)}
+  .msg.bad{background:var(--badbg);color:var(--bad)}
+  .msg.info{border:1px dashed var(--line)}
+  pre{background:var(--code);color:var(--codeink);padding:12px;border-radius:8px;overflow:auto;margin:8px 0 0}
+  .score{font-size:1.3rem;font-weight:700}
+</style>
+</head>
+<body>
+<main>
+  <h1>Luyện sửa lỗi cú pháp HTML</h1>
+  <p class="sub">Tin học 12 · Ôn tập HKI · Câu 1 phần tự luận. Mỗi đoạn mã có một lỗi, em hãy sửa trực tiếp trong khung.</p>
+  <div class="row">
+    <button id="mPractice" class="on">Luyện tập 20 câu</button>
+    <button id="mExam">Thi thử 4 câu (1 điểm)</button>
+  </div>
+  <div id="app"></div>
+</main>
+<script>
+const Q = [
+ {t:"Tiêu đề trang",r:"Đặt tiêu đề hiển thị trên thẻ trình duyệt.",c:"<title>Trang cá nhân<title>",a:["<title>Trang cá nhân</title>"],h:"Thẻ đóng khác thẻ mở ở ký tự nào?",e:"Thẻ đóng phải có dấu / : </title>."},
+ {t:"Tiêu đề lớn nhất",r:"Tạo tiêu đề cấp lớn nhất trên trang.",c:"<h1>Chào mừng bạn đến với trang của mình</h2>",a:["<h1>Chào mừng bạn đến với trang của mình</h1>"],h:"So sánh thẻ mở và thẻ đóng.",e:"Thẻ mở <h1> phải đi với thẻ đóng </h1>."},
+ {t:"Lồng thẻ định dạng",r:"Chữ vừa in đậm vừa in nghiêng.",c:"<p><b><i>Em yêu môn Tin học</b></i></p>",a:["<p><b><i>Em yêu môn Tin học</i></b></p>","<p><i><b>Em yêu môn Tin học</b></i></p>"],h:"Thẻ mở sau thì phải đóng trước.",e:"Các thẻ lồng nhau phải đóng theo thứ tự ngược với thứ tự mở."},
+ {t:"Liên kết",r:"Tạo liên kết đến Google.",c:'<a href="https://www.google.com>Google</a>',a:['<a href="https://www.google.com">Google</a>'],h:"Đếm số dấu nháy kép.",e:"Giá trị thuộc tính phải có đủ dấu nháy mở và nháy đóng."},
+ {t:"Chèn hình ảnh",r:"Hiển thị ảnh hoa.jpg.",c:'<img scr="hoa.jpg" alt="Hoa hướng dương">',a:['<img src="hoa.jpg" alt="Hoa hướng dương">'],h:"Kiểm tra chính tả tên thuộc tính.",e:"Thuộc tính chỉ đường dẫn ảnh là src, không phải scr."},
+ {t:"Đoạn văn",r:"Viết một đoạn văn hoàn chỉnh.",c:"<p>Lớp 12A1 là lớp của em.",a:["<p>Lớp 12A1 là lớp của em.</p>"],h:"Đoạn văn đã kết thúc chưa?",e:"Cần thẻ đóng </p> ở cuối đoạn."},
+ {t:"Danh sách không thứ tự",r:"Danh sách sở thích gồm hai mục.",c:"<ul>\n  <li>Đọc sách</li>\n  <li>Bơi lội<li>\n</ul>",a:["<ul><li>Đọc sách</li><li>Bơi lội</li></ul>"],h:"Xem kỹ mục thứ hai.",e:"Mục thứ hai phải đóng bằng </li>."},
+ {t:"Danh sách có thứ tự",r:"Danh sách đánh số 1, 2.",c:"<ol>\n  <li>Mở máy tính</li>\n  <li>Đăng nhập</li>\n</ul>",a:["<ol><li>Mở máy tính</li><li>Đăng nhập</li></ol>"],h:"Danh sách đánh số dùng thẻ nào?",e:"Mở bằng <ol> thì phải đóng bằng </ol>."},
+ {t:"Địa chỉ liên kết",r:"Liên kết đến trang của Bộ Giáo dục và Đào tạo.",c:'<a link="https://moet.gov.vn">Bộ Giáo dục và Đào tạo</a>',a:['<a href="https://moet.gov.vn">Bộ Giáo dục và Đào tạo</a>'],h:"Thuộc tính nào chứa địa chỉ đích?",e:"Thẻ <a> dùng thuộc tính href để chỉ địa chỉ đích."},
+ {t:"Xuống dòng",r:"Hiển thị hai dòng trong cùng một đoạn.",c:"<p>Dòng thứ nhất</br>Dòng thứ hai</p>",a:["<p>Dòng thứ nhất<br>Dòng thứ hai</p>"],h:"Thẻ xuống dòng là thẻ đơn.",e:"Viết <br>. Không có thẻ </br>."},
+ {t:"Tiêu đề mục",r:"Tạo tiêu đề cấp 2.",c:"<h2 Sở thích của em</h2>",a:["<h2>Sở thích của em</h2>"],h:"Thẻ mở đã đầy đủ chưa?",e:"Thẻ mở thiếu dấu > : <h2>."},
+ {t:"Kích thước ảnh",r:"Ảnh rộng 200 pixel.",c:'<img src="meo.jpg" alt="Con mèo" width=200">',a:['<img src="meo.jpg" alt="Con mèo" width="200">'],h:"Xem giá trị của width.",e:"Giá trị 200 thiếu dấu nháy mở."},
+ {t:"Hàng trong bảng",r:"Một hàng gồm hai ô.",c:"<table border=\"1\">\n  <tr><td>Toán</td><td>Tin học</tr></td>\n</table>",a:['<table border="1"><tr><td>Toán</td><td>Tin học</td></tr></table>'],h:"Ô nằm trong hàng, vậy thẻ nào đóng trước?",e:"Đóng ô </td> trước rồi mới đóng hàng </tr>."},
+ {t:"Ô tiêu đề bảng",r:"Hàng tiêu đề gồm hai ô tiêu đề.",c:"<table border=\"1\">\n  <tr><th>Thứ</th><th>Môn học</td></tr>\n</table>",a:['<table border="1"><tr><th>Thứ</th><th>Môn học</th></tr></table>'],h:"So sánh thẻ mở và đóng của ô thứ hai.",e:"Ô tiêu đề mở bằng <th> phải đóng bằng </th>."},
+ {t:"Mục lục: liên kết trong trang",r:"Bấm vào mục lục thì chuyển đến phần Giới thiệu.",c:'<a href="gioithieu">Giới thiệu</a>\n<h2 id="gioithieu">Giới thiệu</h2>',a:['<a href="#gioithieu">Giới thiệu</a><h2 id="gioithieu">Giới thiệu</h2>'],h:"Liên kết đến vị trí trong cùng trang cần một ký hiệu.",e:'Dùng href="#gioithieu" để trỏ đến phần tử có id="gioithieu".'},
+ {t:"Mục lục: đặt tên vị trí",r:"Bấm vào mục lục thì chuyển đến phần Sở thích.",c:'<a href="#sothich">Sở thích</a>\n<h2 id="#sothich">Sở thích</h2>',a:['<a href="#sothich">Sở thích</a><h2 id="sothich">Sở thích</h2>'],h:"Dấu # chỉ viết ở một trong hai chỗ.",e:"id không có dấu #, chỉ href mới có."},
+ {t:"Mở trong thẻ mới",r:"Liên kết mở trang Google trong thẻ mới.",c:'<a href="https://www.google.com" target="blank">Tìm kiếm</a>',a:['<a href="https://www.google.com" target="_blank">Tìm kiếm</a>'],h:"Giá trị của target thiếu một ký tự.",e:'Giá trị đúng là target="_blank" (có dấu gạch dưới).'},
+ {t:"Cấu trúc trang",r:"Phần head phải kết thúc trước khi phần body bắt đầu.",c:"<html>\n<head>\n  <title>Web của em</title>\n<body>\n</head>\n  <p>Xin chào</p>\n</body>\n</html>",a:["<html><head><title>Web của em</title></head><body><p>Xin chào</p></body></html>"],h:"Vị trí của </head> và <body>.",e:"</head> phải đứng trước <body>."},
+ {t:"Ghi chú",r:"Viết một dòng ghi chú không hiển thị trên trang.",c:"<!- Đây là phần liên hệ -->",a:["<!-- Đây là phần liên hệ -->"],h:"Đếm số dấu gạch ngang ở đầu.",e:"Ghi chú bắt đầu bằng <!-- và kết thúc bằng -->."},
+ {t:"Thuộc tính ảnh",r:"Hiển thị ảnh trường học.",c:'<img src"truong.jpg" alt="Trường em">',a:['<img src="truong.jpg" alt="Trường em">'],h:"Giữa tên thuộc tính và giá trị cần gì?",e:"Phải viết src=\"truong.jpg\", thiếu dấu =."}
+];
+
+const VOID = ["br","img","meta","hr","input","link"];
+// Phân tích chặt chẽ: trả về {key} nếu đúng cú pháp, {err} nếu sai
+function parse(src){
+  let s = src.normalize("NFC").replace(/[“”]/g,'"').replace(/[‘’]/g,"'").trim();
+  const out = [], stack = [];
+  let m;
+  while(s){
+    if(s.startsWith("<!--")){
+      const i = s.indexOf("-->",4);
+      if(i<0) return {err:"Ghi chú chưa được đóng."};
+      out.push("<!--"+s.slice(4,i).trim()+"-->"); s = s.slice(i+3);
+    } else if((m = s.match(/^<!doctype\s+html\s*>/i))){
+      s = s.slice(m[0].length);
+    } else if(s.startsWith("<!")){
+      return {err:"Cú pháp ghi chú chưa đúng."};
+    } else if(s.startsWith("</")){
+      m = s.match(/^<\/([a-z][a-z0-9]*)\s*>/i);
+      if(!m) return {err:"Có một thẻ đóng viết chưa đúng."};
+      const n = m[1].toLowerCase();
+      if(VOID.includes(n)) return {err:"Thẻ <"+n+"> là thẻ đơn, không có thẻ đóng."};
+      const top = stack.pop();
+      if(top!==n) return {err: top ? "Thẻ </"+n+"> không khớp với thẻ đang mở <"+top+">." : "Thẻ </"+n+"> không có thẻ mở."};
+      out.push("</"+n+">"); s = s.slice(m[0].length);
+    } else if(s[0]==="<"){
+      m = s.match(/^<([a-z][a-z0-9]*)/i);
+      if(!m) return {err:"Sau dấu < phải là tên thẻ."};
+      const n = m[1].toLowerCase(), at = {};
+      s = s.slice(m[0].length);
+      while((m = s.match(/^\s+([a-z_][-a-z0-9_:]*)(?:\s*=\s*(?:"([^"<>]*)"|'([^'<>]*)'))?/i))){
+        const k = m[1].toLowerCase();
+        if(k in at) return {err:"Thuộc tính "+k+" bị lặp."};
+        at[k] = m[2] ?? m[3] ?? ""; s = s.slice(m[0].length);
+      }
+      m = s.match(/^\s*\/?>/);
+      if(!m) return {err:"Bên trong thẻ <"+n+"> còn viết sai (kiểm tra dấu >, dấu = và dấu nháy)."};
+      s = s.slice(m[0].length);
+      if(!VOID.includes(n)) stack.push(n);
+      out.push("<"+n+Object.keys(at).sort().map(k=>" "+k+'="'+at[k]+'"').join("")+">");
+    } else {
+      const i = s.indexOf("<"), cut = i<0 ? s.length : i;
+      const text = s.slice(0,cut).replace(/\s+/g," ").trim();
+      if(text) out.push(text);
+      s = s.slice(cut);
+    }
+  }
+  if(stack.length) return {err:"Còn thẻ <"+stack.pop()+"> chưa được đóng."};
+  return {key:out.join("")};
+}
+function grade(q, value){
+  const r = parse(value);
+  if(r.err) return {ok:false, why:r.err};
+  if(q.a.some(x => parse(x).key === r.key)) return {ok:true};
+  return {ok:false, why:"Mã chưa đúng yêu cầu. Chỉ sửa chỗ lỗi, giữ nguyên nội dung còn lại."};
+}
+
+// ---------- Giao diện ----------
+const app = document.getElementById("app");
+const store = {
+  get(){ try{ return new Set(JSON.parse(localStorage.getItem("sualoi-html")||"[]")); }catch(e){ return new Set(); } },
+  set(v){ try{ localStorage.setItem("sualoi-html", JSON.stringify([...v])); }catch(e){} }
+};
+const done = store.get(), drafts = {};
+let cur = 0;
+
+function el(tag, props={}, ...kids){
+  const n = Object.assign(document.createElement(tag), props);
+  n.append(...kids); return n;
+}
+function editor(q, value){
+  const t = el("textarea",{value, rows:Math.max(3, q.c.split("\n").length+1), spellcheck:false});
+  t.setAttribute("autocapitalize","off"); t.setAttribute("autocorrect","off"); t.setAttribute("autocomplete","off");
+  t.setAttribute("aria-label","Khung sửa mã: "+q.t);
+  return t;
+}
+function msg(cls, text){ return el("div",{className:"msg "+cls, textContent:text}); }
+
+function practice(){
+  const q = Q[cur];
+  const nums = el("div",{className:"nums"}, ...Q.map((_,i)=>el("button",{
+    textContent:i+1,
+    className:(done.has(i)?"done ":"")+(i===cur?"cur":""),
+    onclick:()=>{cur=i; practice();}
+  })));
+  const t = editor(q, drafts[cur] ?? q.c), fb = el("div"), count = el("span");
+  const showCount = ()=> count.textContent = "Đã làm đúng "+done.size+"/"+Q.length+" câu";
+  showCount();
+  t.oninput = ()=> drafts[cur] = t.value;
+  const check = el("button",{className:"pri",textContent:"Kiểm tra",onclick:()=>{
+    const r = grade(q, t.value);
+    if(r.ok){ done.add(cur); store.set(done); nums.children[cur].classList.add("done"); showCount(); fb.replaceChildren(msg("ok","Chính xác! "+q.e)); }
+    else fb.replaceChildren(msg("bad","Chưa đúng. "+r.why));
+  }});
+  const hint = el("button",{textContent:"Gợi ý",onclick:()=>fb.replaceChildren(msg("info",q.h))});
+  const answer = el("button",{textContent:"Xem đáp án",onclick:()=>{
+    const m = msg("info",q.e); m.append(el("pre",{textContent:pretty(q)})); fb.replaceChildren(m);
+  }});
+  const reset = el("button",{textContent:"Làm lại",onclick:()=>{delete drafts[cur]; t.value=q.c; fb.replaceChildren();}});
+  const prev = el("button",{textContent:"← Câu trước",disabled:cur===0,onclick:()=>{cur--; practice();}});
+  const next = el("button",{textContent:"Câu sau →",disabled:cur===Q.length-1,onclick:()=>{cur++; practice();}});
+  const clear = el("button",{textContent:"Xóa tiến độ",onclick:()=>{
+    done.clear(); store.set(done); for(const k in drafts) delete drafts[k]; cur=0; practice();
+  }});
+  app.replaceChildren(nums,
+    el("div",{className:"row"}, count, clear),
+    el("section",{className:"card"},
+      el("h2",{textContent:"Câu "+(cur+1)+". "+q.t}), el("p",{className:"req",textContent:"Yêu cầu: "+q.r}),
+      t, el("div",{className:"row"}, check, hint, answer, reset), fb),
+    el("div",{className:"row",style:"justify-content:space-between;margin-top:14px"}, prev, next));
+}
+// Đáp án giữ cách xuống dòng như đề bài
+function pretty(q){
+  if(!q.c.includes("\n")) return q.a[0];
+  return q.a[0].replace(/></g,">\n<").replace(/<\/(td|th)>\n</g,"</$1><").replace(/<tr>\n</g,"<tr><").replace(/><\/tr>/g,"></tr>").replace(/(<\/t[dh]>)\n(<\/tr>)/g,"$1$2");
+}
+
+function exam(){
+  const pool = Q.map((_,i)=>i);
+  for(let i=pool.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [pool[i],pool[j]]=[pool[j],pool[i]]; }
+  const items = pool.slice(0,4).map((qi,k)=>{
+    const q = Q[qi], t = editor(q,q.c), fb = el("div");
+    const card = el("section",{className:"card"},
+      el("h2",{textContent:"Lỗi "+(k+1)+" (0,25 điểm)"}), el("p",{className:"req",textContent:"Yêu cầu: "+q.r}), t, fb);
+    return {q,t,fb,card};
+  });
+  const result = el("div");
+  const submit = el("button",{className:"pri",textContent:"Nộp bài",onclick:()=>{
+    let right = 0;
+    for(const it of items){
+      const r = grade(it.q, it.t.value); it.t.readOnly = true;
+      if(r.ok){ right++; it.fb.replaceChildren(msg("ok","Đúng. "+it.q.e)); }
+      else { const m = msg("bad","Sai. "+it.q.e); m.append(el("pre",{textContent:pretty(it.q)})); it.fb.replaceChildren(m); }
+    }
+    submit.disabled = true;
+    result.replaceChildren(el("p",{className:"score",textContent:"Điểm: "+(right*0.25).toLocaleString("vi-VN")+"/1 ("+right+"/4 lỗi)"}));
+    result.scrollIntoView({behavior:"smooth",block:"center"});
+  }});
+  app.replaceChildren(...items.map(i=>i.card),
+    el("div",{className:"row",style:"margin-top:14px"}, submit, el("button",{textContent:"Đề khác",onclick:exam})),
+    result);
+}
+
+const mP = document.getElementById("mPractice"), mE = document.getElementById("mExam");
+mP.onclick = ()=>{ mP.classList.add("on"); mE.classList.remove("on"); practice(); };
+mE.onclick = ()=>{ mE.classList.add("on"); mP.classList.remove("on"); exam(); };
+practice();
+</script>
+</body>
+</html>
